@@ -1,0 +1,48 @@
+#nav-logo {
+  font-size: 2rem;
+  font-weight: bold;
+  background: linear-gradient(270deg, #ff6a00, #ee0979, #00c6ff);
+  background-size: 600% 600%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: gradientMove 5s ease infinite;
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+#boxColor{
+    border: 10px solid rgba(0, 0, 0, 0.39);
+    width: 250px;
+    height: 250px;
+    border-radius: 30px;
+}
+
+
+#colorBtn {
+  /* Basic button styling (customize as needed) */
+  display: inline-block;
+  padding: 10px 20px;
+  color: #fff;
+  background-color: #007bff; /* Initial color */
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  
+  /* Apply the animation */
+  animation: color-pulse 2s infinite alternate; /* 2s duration, repeats infinitely, reverses direction each cycle */
+}
+
+/* Define the animation sequence */
+@keyframes color-pulse {
+  0% {
+    background-color: #007bff; /* Start color */
+  }
+  100% {
+    background-color: #dc3545; /* End color */
+  }
+}
+
